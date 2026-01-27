@@ -1,1 +1,1 @@
-<a href="https://fox-gieg.com/exan1003/images/jorge_canedo_principles_of_motion_design.gif"><img src="https://fox-gieg.com/exan1003/images/jorge_canedo_principles_of_motion_design.gif" style="width:300px;"></a>
+<a href="https://fox-gieg.com/exan1003/images/jorge_canedo_principles_of_motion_design.gif"><img src="https://fox-gieg.com/exan1003/images/jorge_canedo_principles_of_motion_design.gif" width=300></a>
