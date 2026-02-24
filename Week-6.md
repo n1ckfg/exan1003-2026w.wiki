@@ -1,7 +1,7 @@
 via Gerald Grison, INTM Technician: 
 
 <ul>
-<li>In the INTM Studios (Room 35?, 100 McCaul St.) we have a handful of Dell Gaming PCs that can be used for rendering. We would be able to lock these out for any rendering that would take a long time if so required.</li>
+<li>In the INTM Studios (Room 352/354, 100 McCaul St.) we have a handful of Dell Gaming PCs that can be used for rendering. We would be able to lock these out for any rendering that would take a long time if so required.</li>
 
 <li>There is also the Mix Lab (Room 104, 49 McCaul St.) that has a whole room of gaming PCs for student use.</li>
 
