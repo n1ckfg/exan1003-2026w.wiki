@@ -10,4 +10,5 @@
 ## Rotoscoping ideas
 <ul>
 <li><a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/create-masks-and-composites/object-masking.html">Object masking in Premiere</a></li>
+<li><a href="https://github.com/golanlevin/ExperimentalCapture">Experimental Capture resources</a></li>
 </ul>
