@@ -20,6 +20,7 @@ TK<br>
 <ul>
 <li><a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/create-masks-and-composites/object-masking.html">Object masking in Premiere</a></li>
 <li><a href="https://github.com/golanlevin/ExperimentalCapture">Experimental Capture resources</a></li>
+<li><a href="https://github.com/n1ckfg/ComfyUI-K2P">ComfyUI puppet pin mocap</a></li>
 </ul>
 
 ## misc
