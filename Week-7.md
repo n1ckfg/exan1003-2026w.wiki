@@ -6,3 +6,8 @@
 ### Nvidia GPU
 <a href="https://alicevision.org/view/meshroom.html">Meshroom</a> (Windows, Linux)<br>
 <a href="https://www.realityscan.com/en-US/download">RealityScan</a> aka RealityCapture (Windows)
+
+## Rotoscoping ideas
+<ul>
+<li><a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/create-masks-and-composites/object-masking.html">Object masking in Premiere</a></li>
+</ul>
