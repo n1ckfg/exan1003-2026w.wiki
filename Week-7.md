@@ -1,8 +1,8 @@
 ## Photogrammetry tools
 ### Free and cross-platform
-<a href="https://github.com/colmap/colmap/releases">Colmap</a> | <a href="https://colmap.github.io/install.html">instructions</a>
+<a href="https://github.com/colmap/colmap/releases">Colmap</a> | <a href="https://colmap.github.io/install.html">instructions</a><br>
 <a href="https://github.com/ArthurBrussee/brush">Brush</a>
 
 ### Nvidia GPU
-<a href="https://alicevision.org/view/meshroom.html">Meshroom</a> (Windows, Linux)
+<a href="https://alicevision.org/view/meshroom.html">Meshroom</a> (Windows, Linux)<br>
 <a href="https://www.realityscan.com/en-US/download">RealityScan</a> aka RealityCapture (Windows)
