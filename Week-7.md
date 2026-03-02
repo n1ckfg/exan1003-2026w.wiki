@@ -12,3 +12,9 @@
 <li><a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/create-masks-and-composites/object-masking.html">Object masking in Premiere</a></li>
 <li><a href="https://github.com/golanlevin/ExperimentalCapture">Experimental Capture resources</a></li>
 </ul>
+
+## misc
+<ul>
+<li><a href="https://www.aliphi.com/">Ali Phi</a></li>
+<li><a href="https://sabrinaratte.com/">Sabrina Ratt&eacute;</a></li>
+</ul>
