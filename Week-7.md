@@ -1,6 +1,10 @@
 Colmap
-https://colmap.github.io/install.html
-https://github.com/colmap/colmap/releases
+<ul>
+<li>https://colmap.github.io/install.html</li>
+<li>https://github.com/colmap/colmap/releases</li>
+</ul>
 
 Brush
-https://github.com/ArthurBrussee/brush
+<ul>
+<li>https://github.com/ArthurBrussee/brush</li>
+</ul>
