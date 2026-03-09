@@ -1,7 +1,7 @@
 <ul>
 <li>
 <a href="https://en.wikipedia.org/wiki/Turing_test">The Turing Test</a>, Alan Turing, 1950<br>
-<i>Consciousness is present when a human believes a thing is conscious.</i><br>
+<i>Consciousness is present in a thing when a human believes that thing is conscious.</i><br>
 <a href="https://www.masswerk.at/elizabot/eliza.html">Joseph Weizenbaum - ELIZA (1966)</a>
 </li>
 <li>
