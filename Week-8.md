@@ -1,4 +1,4 @@
-<img src="https://n1ckfg.github.io/exan1003-2026w/images/held_accountable.jpg">
+<img src="https://n1ckfg.github.io/exan1003-2026w/images/held_accountable.jpg" width=256>
 <ul>
 <li>
 <a href="https://en.wikipedia.org/wiki/Turing_test">The Turing Test</a>, Alan Turing, 1950<br>
