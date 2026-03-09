@@ -1,4 +1,4 @@
-<img src="./images/held_accountable.jpg">
+<img src="../../images/held_accountable.jpg">
 <ul>
 <li>
 <a href="https://en.wikipedia.org/wiki/Turing_test">The Turing Test</a>, Alan Turing, 1950<br>
