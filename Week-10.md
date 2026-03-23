@@ -1,0 +1,2 @@
+<a href="https://github.com/adroitwhiz/after-effects-to-blender-export">After Effects to Blender</a><br>
+<a href="https://github.com/sobotka/blender-addons-contrib/blob/master/io_export_after_effects.py">Blender to After Effects</a><br>
